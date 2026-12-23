@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" role="img" aria-labelledby="title desc">
+  <title id="title">Topologie du laboratoire Samba</title>
+  <desc id="desc">Réseau local reliant un serveur Ubuntu Samba, un Windows Server et des postes clients.</desc>
+  <rect width="920" height="390" rx="18" fill="#0b1728"/>
+  <text x="460" y="42" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Réseau local du laboratoire</text>
+  <rect x="350" y="72" width="220" height="65" rx="12" fill="#18304b" stroke="#4388ff" stroke-width="2"/>
+  <text x="460" y="101" fill="#ffffff" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Routeur / LAN</text>
+  <text x="460" y="122" fill="#b9d3fa" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">VMware Bridged / VMnet0</text>
+  <path d="M460 137v34M160 171h600M160 171v35M460 171v35M760 171v35" fill="none" stroke="#7892b3" stroke-width="2"/>
+  <rect x="45" y="206" width="230" height="132" rx="12" fill="#182b43" stroke="#365472"/>
+  <text x="160" y="237" fill="#79aaff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">SERVEUR DE FICHIERS</text>
+  <text x="160" y="268" fill="#ffffff" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">Ubuntu + Samba</text>
+  <text x="160" y="294" fill="#c5d4e7" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">192.168.1.128</text>
+  <text x="160" y="319" fill="#84b4ff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">partage • TCP 445</text>
+  <rect x="345" y="206" width="230" height="132" rx="12" fill="#182b43" stroke="#365472"/>
+  <text x="460" y="237" fill="#79aaff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">MACHINE DE TEST</text>
+  <text x="460" y="268" fill="#ffffff" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">Windows Server</text>
+  <text x="460" y="294" fill="#c5d4e7" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">192.168.1.129</text>
+  <text x="460" y="319" fill="#84b4ff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">lecteurs Y: et Z:</text>
+  <rect x="645" y="206" width="230" height="132" rx="12" fill="#182b43" stroke="#365472"/>
+  <text x="760" y="237" fill="#79aaff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">AUTRES CLIENTS</text>
+  <text x="760" y="268" fill="#ffffff" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">Postes du LAN</text>
+  <text x="760" y="294" fill="#c5d4e7" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">IP selon DHCP</text>
+  <text x="760" y="319" fill="#84b4ff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">accès authentifié</text>
+  <text x="460" y="372" fill="#91a8c3" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Adresses relevées dans les captures — à adapter au réseau réel.</text>
+</svg>

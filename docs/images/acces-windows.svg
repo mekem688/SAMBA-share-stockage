@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 920 270" role="img" aria-labelledby="title desc">
+  <title id="title">Connexion Windows au partage Samba</title>
+  <desc id="desc">Le client Windows fournit les identifiants Samba et accède aux partages par l'explorateur ou un lecteur réseau.</desc>
+  <rect width="920" height="270" rx="18" fill="#0b1728"/>
+  <text x="460" y="42" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">Du serveur au lecteur réseau Windows</text>
+  <rect x="34" y="88" width="215" height="112" rx="12" fill="#182b43" stroke="#365472"/>
+  <text x="141" y="121" fill="#79aaff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">1 • SERVEUR UBUNTU</text>
+  <text x="141" y="151" fill="#ffffff" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">smbd actif</text>
+  <text x="141" y="177" fill="#c5d4e7" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">192.168.1.128</text>
+  <path d="M254 144h60" stroke="#79aaff" stroke-width="3"/>
+  <path d="m306 136 10 8-10 8" fill="none" stroke="#79aaff" stroke-width="3"/>
+  <rect x="325" y="88" width="270" height="112" rx="12" fill="#182b43" stroke="#365472"/>
+  <text x="460" y="121" fill="#79aaff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">2 • AUTHENTIFICATION</text>
+  <text x="460" y="151" fill="#ffffff" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Utilisateur : mekem</text>
+  <text x="460" y="177" fill="#c5d4e7" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">Mot de passe Samba</text>
+  <path d="M600 144h60" stroke="#79aaff" stroke-width="3"/>
+  <path d="m652 136 10 8-10 8" fill="none" stroke="#79aaff" stroke-width="3"/>
+  <rect x="671" y="88" width="215" height="112" rx="12" fill="#182b43" stroke="#365472"/>
+  <text x="778" y="121" fill="#79aaff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">3 • EXPLORATEUR</text>
+  <text x="778" y="151" fill="#ffffff" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">\\192.168.1.128</text>
+  <text x="778" y="177" fill="#c5d4e7" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">Y: mekem • Z: partage</text>
+  <text x="460" y="238" fill="#f4c96b" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">Utiliser un compte authentifié — ne pas activer l’accès invité non sécurisé.</text>
+</svg>
