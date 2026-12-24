@@ -129,6 +129,10 @@ Avec cette section, le compte `mekem` accède à son dossier personnel via
 `\\192.168.1.128\mekem`. Ne partagez pas le dossier personnel d’un compte à
 tout le réseau.
 
+![Configuration de la section homes dans smb.conf](docs/images/captures/01-configuration-samba.png)
+
+*Capture 1 — Exemple de configuration `[homes]` dans `smb.conf`.*
+
 ## 4. Vérifier et démarrer le service
 
 Valider la syntaxe avant d’appliquer la configuration :
@@ -150,6 +154,10 @@ sudo systemctl status smbd --no-pager
 - `restart` recharge la configuration en redémarrant le service.
 - `status` doit indiquer `active (running)` ; c’est l’état visible sur la
   capture du terminal Ubuntu.
+
+![État actif du service smbd sur Ubuntu](docs/images/captures/02-service-samba-actif.png)
+
+*Capture 2 — `smbd` est activé et son état est `active (running)`.*
 
 Si le pare-feu UFW est actif, autoriser SMB sur le réseau de confiance :
 
@@ -191,6 +199,18 @@ passe créé avec `smbpasswd`. La capture Windows montre l’accès au partage e
 dossier `dossier top secret`. Celui-ci est un nom de dossier visible dans la
 capture, pas une preuve de chiffrement ou de protection supplémentaire.
 
+![Fenêtre Windows de saisie des identifiants réseau](docs/images/captures/03-authentification-windows.png)
+
+*Capture 3 — Saisir le compte Samba et son mot de passe. Ne pas activer l’accès
+invité non sécurisé pour contourner l’avertissement Windows.*
+
+Après authentification, l’Explorateur affiche le contenu du partage :
+
+![Contenu du partage Samba ouvert depuis Windows](docs/images/captures/04-partage-windows.png)
+
+*Capture 4 — Exemple du dossier `dossier top secret` dans `partage`. Le nom du
+dossier ne remplace pas les permissions ni l’authentification.*
+
 Pour associer des lettres de lecteur dans **Invite de commandes** ou
 **PowerShell** :
 
@@ -203,6 +223,17 @@ L’astérisque `*` demande le mot de passe de façon interactive au lieu de
 l’inscrire dans la commande. `Z:` correspond au partage `partage` ; `Y:`
 correspond au partage personnel facultatif `[homes]`. Pour ne connecter que le
 partage `partage`, exécuter uniquement la première commande.
+
+![Lecteurs réseau Y et Z visibles dans Ce PC](docs/images/captures/05-lecteurs-reseau.png)
+
+*Capture 5 — Les lecteurs réseau `Y:` (`mekem`) et `Z:` (`partage`) apparaissent
+dans l’Explorateur Windows.*
+
+Le lecteur personnel `Y:` donne accès au dossier de l’utilisateur :
+
+![Contenu du lecteur réseau personnel mekem](docs/images/captures/06-partage-personnel.png)
+
+*Capture 6 — Exemple du contenu du partage personnel `mekem` sur `Y:`.*
 
 ![Étapes de vérification et accès Windows](docs/images/acces-windows.svg)
 
